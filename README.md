@@ -4,7 +4,7 @@ GGBond Launcher（Android）的社区插件目录。任何人都可以通过 Pul
 
 - 启动器内「插件市场」→「仓库」→「社区仓库」即可切换到本仓库。
 - 目录入口：仓库根目录 `index.json`（schema 版本 1）。
-- 官方插件仓库：`qianxingbuyiyu/ggbond-plugin-market`
+- 官方插件仓库（官方插件不放在本仓库）：`qianxingbuyiyu/ggbond-plugin-market`
 - 碰撞/字段/镜像/下载校验规范见官方仓库的 `docs/MARKET_API.md`。
 
 ## 投稿方式
@@ -56,11 +56,11 @@ PY
 
 ## 纯 Java 源码构建
 
-本仓库同步了 `plugin-api/`、`sources/` 示例与 `scripts/build-plugin.sh`、`scripts/ggbond-plugin-mcp.py`。
-写好 `.java` 源码后直接：
+本仓库同步了 `plugin-api/`、`scripts/build-plugin.sh`、`scripts/ggbond-plugin-mcp.py` 供社区作者使用。
+把源码放到 `sources/<id>/` 后执行：
 
 ```bash
 bash scripts/build-plugin.sh sources/<id> plugins/<id>/<id>-1.0.0.jar
 ```
 
-也可以把 `scripts/ggbond-plugin-mcp.py` 作为 MCP stdio 服务器接入 AI 工具，直接帮你生成和构建源码插件。
+注意：社区目录只收录社区投稿，**不包含官方插件**；官方插件在 `qianxingbuyiyu/ggbond-plugin-market`。
