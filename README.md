@@ -53,3 +53,14 @@ PY
 
 - 只接受 Android 外部插件（DEX JAR），不接受 APK 或仅 JVM 的 `.class` JAR。
 - 插件在启动器进程内运行，拥有启动器权限，请勿提交恶意或越权代码。
+
+## 纯 Java 源码构建
+
+本仓库同步了 `plugin-api/`、`sources/` 示例与 `scripts/build-plugin.sh`、`scripts/ggbond-plugin-mcp.py`。
+写好 `.java` 源码后直接：
+
+```bash
+bash scripts/build-plugin.sh sources/<id> plugins/<id>/<id>-1.0.0.jar
+```
+
+也可以把 `scripts/ggbond-plugin-mcp.py` 作为 MCP stdio 服务器接入 AI 工具，直接帮你生成和构建源码插件。
